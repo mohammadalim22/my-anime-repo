@@ -2,7 +2,7 @@
   {
     "name": "Dummy Provider",
     "internalName": "com.example.sampleextension.DummyProvider",
-    "url": "এখানে_APK_লিংক_বসাবেন",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v1/sample-extension-debug.apk",
     "version": 1,
     "apiVersion": 1,
     "status": 1,
