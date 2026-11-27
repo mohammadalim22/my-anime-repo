@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Dummy Provider",
+    "internalName": "com.example.sampleextension.DummyProvider",
+    "url": "এখানে_APK_লিংক_বসাবেন",
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://picsum.photos/200",
+    "authors": ["Mohammad Alim"],
+    "language": "en",
+    "tvTypes": ["MOVIE", "ANIME"]
+  }
+]
