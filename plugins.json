@@ -14,7 +14,7 @@
   {
     "name": "Anime Kai (Scraper)",
     "internalName": "com.example.jsoupscraper.AnimeKaiProvider",
-    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.1.apk",
     "version": 1,
     "apiVersion": 1,
     "status": 1,
@@ -26,7 +26,7 @@
   {
     "name": "Anime Salt (Scraper)",
     "internalName": "com.example.jsoupscraper.AnimeSaltProvider",
-    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.1.apk",
     "version": 1,
     "apiVersion": 1,
     "status": 1,
