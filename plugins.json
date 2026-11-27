@@ -10,5 +10,29 @@
     "authors": ["Mohammad Alim"],
     "language": "en",
     "tvTypes": ["MOVIE", "ANIME"]
+  },
+  {
+    "name": "Anime Kai (Scraper)",
+    "internalName": "com.example.jsoup_scraper_extension.AnimeKaiProvider",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://picsum.photos/201",
+    "authors": ["You"],
+    "language": "en",
+    "tvTypes": ["ANIME"]
+  },
+  {
+    "name": "Anime Salt (Scraper)",
+    "internalName": "com.example.jsoup_scraper_extension.AnimeSaltProvider",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://picsum.photos/202",
+    "authors": ["You"],
+    "language": "en",
+    "tvTypes": ["ANIME"]
   }
 ]
