@@ -12,10 +12,10 @@
     "tvTypes": ["MOVIE", "ANIME"]
   },
   {
-    "name": "Anime Kai (Scraper)",
+    "name": "Anime Kai",
     "internalName": "com.example.jsoupscraper.AnimeKaiProvider",
-    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
-    "version": 2,
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v3/jsoup-scraper-extension-debug.1.apk",
+    "version": 3,
     "apiVersion": 1,
     "status": 1,
     "iconUrl": "https://picsum.photos/201",
@@ -24,15 +24,27 @@
     "tvTypes": ["ANIME"]
   },
   {
-    "name": "Anime Salt (Scraper)",
+    "name": "Anime Salt",
     "internalName": "com.example.jsoupscraper.AnimeSaltProvider",
-    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v2/jsoup-scraper-extension-debug.apk",
-    "version": 2,
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v3/jsoup-scraper-extension-debug.1.apk",
+    "version": 3,
     "apiVersion": 1,
     "status": 1,
     "iconUrl": "https://picsum.photos/202",
     "authors": ["You"],
     "language": "en",
     "tvTypes": ["ANIME"]
+  },
+  {
+    "name": "MovieBox",
+    "internalName": "com.example.jsoupscraper.MovieBoxProvider",
+    "url": "https://github.com/mohammadalim22/my-anime-repo/releases/download/v3/jsoup-scraper-extension-debug.1.apk",
+    "version": 3,
+    "apiVersion": 1,
+    "status": 1,
+    "iconUrl": "https://picsum.photos/203",
+    "authors": ["You"],
+    "language": "en",
+    "tvTypes": ["MOVIE", "TV_SERIES"]
   }
 ]
